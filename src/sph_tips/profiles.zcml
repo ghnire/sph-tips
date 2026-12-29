@@ -1,0 +1,14 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    i18n_domain="sph_tips">
+
+    <genericsetup:registerProfile
+        name="default"
+        title="SparkNet Tips"
+        directory="profiles/default"
+        description="Reusable Tips content type for SparkNet"
+        provides="Products.GenericSetup.interfaces.EXTENSION"
+        />
+
+</configure>

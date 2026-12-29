@@ -1,0 +1,50 @@
+[project]
+name = "sph-tips"
+version = "0.1.0"
+description = "Reusable Tips content type for SparkNet (Plone 6)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [
+    { name = "ghnire" },
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: Plone",
+    "Framework :: Plone :: 6.0",
+    "Framework :: Plone :: Addon",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "Products.CMFPlone>=6.0,<6.1",
+    "plone.api",
+    "plone.restapi",
+]
+
+[project.entry-points."z3c.autoinclude.plugin"]
+target = "plone"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sph_tips"]
+
+[tool.towncrier]
+name = "sph-tips"
+directory = "news"
+filename = "CHANGELOG.md"
+title_format = "{name} {version} ({project_date})"
+
+[tool.towncrier.fragment.feature]
+name = "Features"
+
+[tool.towncrier.fragment.bugfix]
+name = "Bug fixes"
+
+[tool.towncrier.fragment.doc]
+name = "Documentation"
+
+[tool.towncrier.fragment.misc]
+name = "Other changes"

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<object
+    name="Tip"
+    meta_type="Dexterity FTI">
+
+  <property name="title">Tip</property>
+  <property name="description">Reusable short tip for SparkNet widgets</property>
+
+  <property name="factory">Tip</property>
+  <property name="add_view_expr">string:${folder_url}/++add++Tip</property>
+
+  <property name="global_allow">True</property>
+  <property name="filter_content_types">True</property>
+  <property name="allowed_content_types" />
+
+  <property name="allow_discussion">False</property>
+
+  <property name="klass">sph_tips.content.tip.Tip</property>
+  <property name="schema">sph_tips.content.tip.ITip</property>
+
+  <property name="behaviors">
+    <element value="plone.dublincore" />
+    <element value="plone.namefromtitle" />
+    <element value="plone.excludefromnavigation" />
+  </property>
+
+  <property name="schema_policy">dexterity</property>
+
+  <property name="default_view">view</property>
+  <property name="immediate_view">view</property>
+
+  <alias from="(Default)" to="(dynamic view)" />
+  <alias from="view" to="(selected layout)" />
+  <alias from="edit" to="@@edit" />
+
+</object>

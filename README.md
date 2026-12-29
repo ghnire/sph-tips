@@ -1,6 +1,6 @@
-# SparkNet Tips
+# Tips
 
-Reusable Dexterity Tip content type for SparkNet.
+Reusable Dexterity Tip content type for Plone.
 
 ## Compatibility
 
@@ -18,6 +18,6 @@ The additional category field uses the sph_tips.categories vocabulary.
 
 ## Development
 
-Developed independently from the SparkNet theme.
+Developed as a standalone Plone add-on.
 
-Integration testing takes place in the sphnl25-theme-test environment.
+Integration testing takes place in a separate Plone development environment.

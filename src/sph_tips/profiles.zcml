@@ -5,9 +5,9 @@
 
     <genericsetup:registerProfile
         name="default"
-        title="SparkNet Tips"
+        title="Tips"
         directory="profiles/default"
-        description="Reusable Tips content type for SparkNet"
+        description="Reusable Tips content type for Plone"
         provides="Products.GenericSetup.interfaces.EXTENSION"
         />
 

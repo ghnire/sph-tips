@@ -4,7 +4,7 @@
     meta_type="Dexterity FTI">
 
   <property name="title">Tip</property>
-  <property name="description">Reusable short tip for SparkNet widgets</property>
+  <property name="description">Reusable short tip for Plone widgets</property>
 
   <property name="factory">Tip</property>
   <property name="add_view_expr">string:${folder_url}/++add++Tip</property>

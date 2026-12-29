@@ -5,7 +5,7 @@ from zope.interface import implementer
 
 
 class ITip(model.Schema):
-    """Schema for a reusable SparkNet Tip."""
+    """Schema for a reusable Plone Tip."""
 
     category = schema.Choice(
         title="Category",

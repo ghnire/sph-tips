@@ -6,7 +6,7 @@ from zope.schema.vocabulary import SimpleVocabulary
 
 @provider(IVocabularyFactory)
 def categories_vocabulary(context):
-    """Available categories for reusable SparkNet Tips."""
+    """Available categories for reusable Tips."""
 
     categories = [
         ("denk", "Denk"),

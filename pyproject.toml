@@ -1,7 +1,7 @@
 [project]
 name = "sph-tips"
 version = "0.1.0"
-description = "Reusable Tips content type for SparkNet (Plone 6)"
+description = "Reusable Tips content type for Plone 6"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 authors = [
